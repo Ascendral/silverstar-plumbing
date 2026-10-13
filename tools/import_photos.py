@@ -26,7 +26,7 @@ import tempfile
 from PIL import Image, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = "/Users/zanderone/Desktop/SilverstartPlumbing "   # trailing space is real
+SRC = "/Volumes/AIStorage/AI/Desktop-Archive-2026-10-13/client-photos/SilverstartPlumbing"
 PHOTOS = os.path.join(ROOT, "img", "photos")
 GALLERY = os.path.join(ROOT, "img", "gallery")
 
